@@ -1,3 +1,7 @@
+if true then
+  return {}
+end
+
 return {
   "3rd/diagram.nvim",
   dependencies = {
